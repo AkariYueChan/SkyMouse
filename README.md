@@ -173,6 +173,6 @@ python3 -B Tools/public-zip.py Tools/.build/SkyMouse-release.zip SkyMouse.zip > 
 -----------------------------------------------------------------------------------------------------------------------------------
 Astra好难绷啊，写这么多废话
 
-##License
+## License
 
 代码采用 [MIT 许可证](LICENSE)。
