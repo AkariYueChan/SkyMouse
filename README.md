@@ -148,8 +148,6 @@ SkyMouse 是独立的 macOS 应用，无需修改 PlayCover 键位或游戏文�
 - 菜单打开后，光标偶尔显示较晚，或已能移动和点击但箭头仍不可见。可先按住 Option，必要时长按 Esc 暂停接管。
 - 聊天时使用触控板仍可能打断输入。SkyMouse 目前无法消除这一现象。
 
-可在 [Issues](https://github.com/AkariYueChan/SkyMouse/issues) 留下系统、PlayCover 和 SkyMouse 版本、鼠标型号及复现步骤。请先遮挡截图里的账号、好友和聊天信息。
-
 ### 后续计划
 
 - 降低光标恢复延迟，排查滚轮偶发失效。
@@ -172,5 +170,9 @@ python3 -B Tools/verify-core.py
 ```sh
 python3 -B Tools/public-zip.py Tools/.build/SkyMouse-release.zip SkyMouse.zip > SkyMouse.zip.sha256
 ```
+-----------------------------------------------------------------------------------------------------------------------------------
+Astra好难绷啊，写这么多废话
+
+##License
 
 代码采用 [MIT 许可证](LICENSE)。
